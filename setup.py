@@ -20,6 +20,6 @@ setup(name='vCenterREST',
       long_description_content_type="text/markdown",
       author='David Shapiro',
       author_email='daveshap37@gmail.com',
-      license='MIT',
+      license='LicenseRef-MITNC-1.0',
       packages=['vCenterREST'],
       zip_safe=False)
